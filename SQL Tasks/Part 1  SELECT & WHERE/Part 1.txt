@@ -1,0 +1,86 @@
+SELECT * FROM customer;
+
+SELECT first_name, last_name FROM customer;
+
+SELECT title, description FROM film;
+
+SELECT * FROM customer
+WHERE active = 1;
+
+SELECT * FROM customer
+WHERE active = 0;
+
+SELECT * FROM customer
+WHERE store_id = 1;
+
+SELECT * FROM customer
+WHERE store_id = 2;
+
+SELECT * FROM film
+WHERE rating = 'PG';
+
+SELECT * FROM film
+WHERE rating = 'R';
+
+SELECT * FROM film
+WHERE rating = 'G';
+
+SELECT * FROM film
+WHERE rental_rate = 0.99;
+
+SELECT * FROM film
+WHERE rental_rate = 4.99;
+
+SELECT * FROM film
+WHERE length > 150;
+
+SELECT * FROM film
+WHERE length < 60;
+
+SELECT * FROM film
+WHERE replacement_cost > 25;
+
+SELECT * FROM film
+WHERE replacement_cost < 15;
+
+SELECT * FROM payment
+WHERE amount = 5.99;
+
+SELECT * FROM payment
+WHERE amount > 7;
+
+SELECT * FROM customer
+WHERE first_name = 'JOHN';
+
+SELECT * FROM customer
+WHERE last_name = 'SMITH';
+
+SELECT * FROM staff
+WHERE store_id = 1;
+
+SELECT * FROM staff
+WHERE store_id = 2;
+
+SELECT * FROM rental
+WHERE rental_date > '2005-06-01';
+
+SELECT * FROM payment
+WHERE payment_date > '2005-07-01';
+
+SELECT * FROM film
+WHERE rental_duration = 5;
+
+SELECT * FROM film
+WHERE rental_duration > 5;
+
+SELECT * FROM customer
+WHERE address_id > 100;
+
+SELECT * FROM film
+WHERE language_id = 1;
+
+SELECT * FROM payment
+WHERE customer_id = 10;
+
+SELECT * FROM rental
+WHERE customer_id = 20;
