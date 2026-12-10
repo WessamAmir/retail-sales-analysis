@@ -1,0 +1,50 @@
+SELECT store_id, COUNT(*) FROM customer GROUP BY store_id;
+
+SELECT rating, COUNT(*) FROM film GROUP BY rating;
+
+SELECT rating, AVG(rental_rate) FROM film GROUP BY rating;
+
+SELECT rating, MAX(length) FROM film GROUP BY rating;
+
+SELECT rating, MIN(length) FROM film GROUP BY rating;
+
+SELECT rating, AVG(length) FROM film GROUP BY rating;
+
+SELECT rental_duration, COUNT(*) FROM film GROUP BY rental_duration;
+
+SELECT rental_rate, COUNT(*) FROM film GROUP BY rental_rate;
+
+SELECT customer_id, SUM(amount) FROM payment GROUP BY customer_id;
+
+SELECT customer_id, AVG(amount) FROM payment GROUP BY customer_id;
+
+SELECT customer_id, COUNT(*) FROM payment GROUP BY customer_id;
+
+SELECT customer_id, MAX(amount) FROM payment GROUP BY customer_id;
+
+SELECT customer_id, MIN(amount) FROM payment GROUP BY customer_id;
+
+SELECT customer_id, COUNT(*) FROM rental GROUP BY customer_id;
+
+SELECT staff_id, COUNT(*) FROM payment GROUP BY staff_id;
+
+SELECT staff_id, SUM(amount) FROM payment GROUP BY staff_id;
+
+SELECT staff_id, AVG(amount) FROM payment GROUP BY staff_id;
+
+SELECT replacement_cost, COUNT(*) FROM film GROUP BY replacement_cost;
+
+SELECT film_id, COUNT(*) FROM inventory GROUP BY film_id;
+
+SELECT inventory_id, COUNT(*) FROM rental GROUP BY inventory_id;
+
+SELECT staff_id, SUM(amount) FROM payment GROUP BY staff_id;
+
+SELECT active, COUNT(*) FROM customer GROUP BY active;
+
+SELECT language_id, COUNT(*) FROM film GROUP BY language_id;
+
+SELECT DATE(payment_date), SUM(amount) FROM payment GROUP BY DATE(payment_date);
+
+SELECT DATE(payment_date), COUNT(*) FROM payment GROUP BY DATE(payment_date);
+

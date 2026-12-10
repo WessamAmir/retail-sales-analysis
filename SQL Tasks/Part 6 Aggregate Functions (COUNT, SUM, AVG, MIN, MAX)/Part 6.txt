@@ -1,0 +1,49 @@
+SELECT COUNT(*) FROM customer;
+
+SELECT COUNT(*) FROM film;
+
+SELECT COUNT(*) FROM payment;
+
+SELECT COUNT(*) FROM rental;
+
+SELECT COUNT(*) FROM staff;
+
+SELECT SUM(amount) FROM payment;
+
+SELECT AVG(amount) FROM payment;
+
+SELECT MAX(amount) FROM payment;
+
+SELECT MIN(amount) FROM payment;
+
+SELECT AVG(length) FROM film;
+
+SELECT MAX(length) FROM film;
+
+SELECT MIN(length) FROM film;
+
+SELECT MAX(replacement_cost) FROM film;
+
+SELECT MIN(replacement_cost) FROM film;
+
+SELECT AVG(rental_rate) FROM film;
+
+SELECT SUM(replacement_cost) FROM film;
+
+SELECT MAX(rental_duration) FROM film;
+
+SELECT MIN(rental_duration) FROM film;
+
+SELECT COUNT(*) FROM customer WHERE active = 1;
+
+SELECT COUNT(*) FROM customer WHERE active = 0;
+
+SELECT AVG(replacement_cost) FROM film;
+
+SELECT MAX(rental_rate) FROM film;
+
+SELECT MIN(rental_rate) FROM film;
+
+SELECT COUNT(*) FROM inventory;
+
+SELECT COUNT(DISTINCT customer_id) FROM payment;
