@@ -1,0 +1,39 @@
+SELECT * FROM customer ORDER BY first_name ASC;
+
+SELECT * FROM customer ORDER BY last_name DESC;
+
+SELECT * FROM film ORDER BY rental_rate ASC;
+
+SELECT * FROM film ORDER BY rental_rate DESC;
+
+SELECT * FROM film ORDER BY length ASC;
+
+SELECT * FROM film ORDER BY length DESC;
+
+SELECT * FROM film ORDER BY replacement_cost DESC;
+
+SELECT * FROM payment ORDER BY amount ASC;
+
+SELECT * FROM payment ORDER BY amount DESC;
+
+SELECT * FROM rental ORDER BY rental_date DESC;
+
+SELECT * FROM customer ORDER BY customer_id DESC;
+
+SELECT * FROM film ORDER BY title ASC;
+
+SELECT * FROM film ORDER BY rating ASC;
+
+SELECT * FROM payment ORDER BY payment_date DESC;
+
+SELECT * FROM staff ORDER BY first_name ASC;
+
+SELECT * FROM film ORDER BY rental_duration DESC;
+
+SELECT * FROM customer ORDER BY store_id ASC, first_name ASC;
+
+SELECT * FROM film ORDER BY rating ASC, rental_rate ASC;
+
+SELECT * FROM payment ORDER BY customer_id ASC, amount DESC;
+
+SELECT * FROM film ORDER BY length ASC, rental_rate DESC;

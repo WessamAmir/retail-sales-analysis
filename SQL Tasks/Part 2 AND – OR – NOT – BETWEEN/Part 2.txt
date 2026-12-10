@@ -1,0 +1,56 @@
+SELECT * FROM customer WHERE active = 1 AND store_id = 1;
+
+SELECT * FROM customer WHERE active = 1 AND store_id = 2;
+
+SELECT * FROM film WHERE rating = 'PG' AND rental_rate < 3;
+
+SELECT * FROM film
+WHERE rating = 'R' AND length > 120;
+
+SELECT * FROM film
+WHERE rental_rate > 2 AND replacement_cost > 20;
+
+SELECT * FROM customer
+WHERE store_id = 1 OR store_id = 2;
+
+SELECT * FROM film
+WHERE rating = 'G' OR rating = 'PG';
+
+SELECT * FROM film
+WHERE rating = 'PG-13' OR rating = 'R';
+
+SELECT * FROM payment
+WHERE amount BETWEEN 2 AND 6;
+
+SELECT * FROM film
+WHERE length BETWEEN 80 AND 120;
+
+SELECT * FROM film
+WHERE replacement_cost BETWEEN 15 AND 25;
+
+SELECT * FROM customer
+WHERE customer_id BETWEEN 10 AND 30;
+
+SELECT * FROM rental
+WHERE rental_id BETWEEN 100 AND 200;
+
+SELECT * FROM payment
+WHERE amount <> 5.99;
+
+SELECT * FROM film
+WHERE rating <> 'R';
+
+SELECT * FROM customer
+WHERE active = 0;
+
+SELECT * FROM film
+WHERE rental_rate <> 0.99;
+
+SELECT * FROM payment
+WHERE amount > 3 AND amount < 8;
+
+SELECT * FROM film
+WHERE rating = 'PG' AND length BETWEEN 90 AND 150;
+
+SELECT * FROM customer
+WHERE active = 1 AND (store_id = 2 OR store_id = 1);

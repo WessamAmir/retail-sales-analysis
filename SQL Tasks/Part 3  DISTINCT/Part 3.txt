@@ -1,0 +1,29 @@
+SELECT DISTINCT rating FROM film;
+
+SELECT DISTINCT rental_rate FROM film;
+
+SELECT DISTINCT rental_duration FROM film;
+
+SELECT DISTINCT length FROM film;
+
+SELECT DISTINCT replacement_cost FROM film;
+
+SELECT DISTINCT store_id FROM customer;
+
+SELECT DISTINCT language_id FROM film;
+
+SELECT DISTINCT amount FROM payment;
+
+SELECT DISTINCT staff_id FROM payment;
+
+SELECT DISTINCT customer_id FROM rental;
+
+SELECT DISTINCT film_id FROM inventory;
+
+SELECT DISTINCT rental_date FROM rental;
+
+SELECT DISTINCT payment_date FROM payment;
+
+SELECT DISTINCT rating, rental_rate FROM film;
+
+SELECT DISTINCT rental_duration, replacement_cost FROM film;
